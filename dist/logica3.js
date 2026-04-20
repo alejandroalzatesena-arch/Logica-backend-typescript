@@ -27,7 +27,7 @@ class UsuarioService {
     }
 }
 const servicio = new UsuarioService();
-servicio.crear({ id: 1, nombre: "Alejandro", correo: "alejo@mail.com", activo: true });
+servicio.crear({ id: 1, nombre: "Alejandro", correo: "alejandroalzatesema@gmail.com", activo: true });
 servicio.desactivar(1);
 console.log(servicio.listarActivos());
 //# sourceMappingURL=logica3.js.map

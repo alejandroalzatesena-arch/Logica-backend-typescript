@@ -26,7 +26,7 @@ class UsuarioService {
 
     if (encontrados.length > 0) {
   
-      encontrados[0].activo = false;
+      encontrados[0]!.activo = false;
       console.log(`Usuario con ID ${id} desactivado.`);
     } else {
       console.log("Usuario no encontrado.");
@@ -41,6 +41,6 @@ class UsuarioService {
 
 
 const servicio = new UsuarioService();
-servicio.crear({ id: 1, nombre: "Alejandro", correo: "alejo@mail.com", activo: true });
+servicio.crear({ id: 1, nombre: "Alejandro", correo: "alejandroalzatesema@gmail.com", activo: true });
 servicio.desactivar(1);
 console.log(servicio.listarActivos());
